@@ -1,0 +1,294 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Download ClassAI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-container": "#5d6478",
+                      "on-primary-container": "#f3f1ff",
+                      "on-error": "#ffffff",
+                      "surface-tint": "#3d4dd7",
+                      "secondary": "#575e72",
+                      "surface-container-high": "#e7e8ea",
+                      "on-secondary": "#ffffff",
+                      "inverse-on-surface": "#f0f1f3",
+                      "secondary-fixed-dim": "#bfc6dd",
+                      "primary": "#3444ce",
+                      "surface-dim": "#d9dadc",
+                      "on-primary-fixed-variant": "#2031bf",
+                      "surface-variant": "#e1e2e4",
+                      "surface-container-low": "#f2f4f6",
+                      "primary-fixed-dim": "#bdc2ff",
+                      "outline-variant": "#c5c5d7",
+                      "surface-container-highest": "#e1e2e4",
+                      "on-tertiary": "#ffffff",
+                      "on-tertiary-container": "#eaf4ff",
+                      "surface-container": "#edeef0",
+                      "surface-bright": "#f8f9fb",
+                      "tertiary-container": "#0076a9",
+                      "secondary-fixed": "#dbe2fa",
+                      "background": "#f8f9fb",
+                      "on-primary": "#ffffff",
+                      "inverse-surface": "#2e3132",
+                      "surface": "#f8f9fb",
+                      "on-error-container": "#93000a",
+                      "inverse-primary": "#bdc2ff",
+                      "on-secondary-fixed-variant": "#3f4759",
+                      "on-tertiary-fixed": "#001e2f",
+                      "primary-container": "#4f5fe8",
+                      "tertiary": "#005c85",
+                      "tertiary-fixed-dim": "#89ceff",
+                      "on-surface": "#191c1e",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed": "#c9e6ff",
+                      "secondary-container": "#dbe2fa",
+                      "on-surface-variant": "#454654",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed-variant": "#004c6e",
+                      "on-background": "#191c1e",
+                      "on-primary-fixed": "#000964",
+                      "primary-fixed": "#dfe0ff",
+                      "surface-container-lowest": "#ffffff",
+                      "outline": "#757686",
+                      "on-secondary-fixed": "#141b2c"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "40px",
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .hover-lift {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        .btn-scale {
+            transition: transform 0.1s ease;
+        }
+        .btn-scale:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar (Linear/Transactional intent - suppressed navigation links per rules, keeping shell for brand) -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="flex items-center gap-4 cursor-pointer">
+<img alt="PrimeClass Logo" class="h-10 w-10 object-contain rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-zY-m3_KcCC5tiIKTULq1n0MaBIES9rlWwv0jh-9O7x0y7RhKF75lIemx6E1Q4PNb2C85JUm6FM7914ceIkf1QciHQ4IytiXeXG43bemy-NR3JL5HpJ5_ZLFiDc4fRlGcVmZBTcox4XLMdT0Arb4slfF3ybzaAJiCoBh40b8YjLV2FYBhC03JoMrohqkWH7NS1o53Pw9lWDpKbxwk9JKbtA0_zlOYKO4kwL16qrxloXgzX1dVn1gaxU_RzwMu7GEJSQ">
+<span class="font-headline-md text-headline-md text-primary tracking-tight">PrimeClass</span>
+</div>
+<!-- Navigation links suppressed for transactional download page -->
+<button class="bg-primary text-on-primary px-6 py-2 rounded-lg font-label-md text-label-md hover:opacity-90 btn-scale hidden md:flex items-center gap-2">
+                Get Started <span class="material-symbols-outlined text-[18px]">school</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-32 pb-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full flex flex-col items-center justify-center">
+<!-- Hero Section -->
+<div class="text-center max-w-3xl mb-16">
+<div class="mb-8 flex justify-center">
+<img alt="ClassAI Icon" class="w-24 h-24 object-contain shadow-sm rounded-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5ZmhR9u5IbvZx963b3P_Dqwe8oIGBWo0nLB4jSar5itV4BDVJDYujvnn34X-mj995AtWmjugwcCAnQ0bErpwJcT2Mutk0LBG5qXQRSlyYba876b8X0BMJOXHWZlXJ-cymzhwMzZuKlVuRa0e7rdgti42hD00Gq-Dz6kTnMcIIuodO4VfqkEXztcEL1a0oQFTHYXOXo1Q34OwoZB_r2DR0CuzX29x331z5pwFQGvh6avyLssVFJX0ER0hOH73ePdNwPg">
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface mb-4">
+                Get ClassAI for your device.
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                The professional, offline-first tool for Nigerian educators. Download and start creating lesson notes in minutes.
+            </p>
+</div>
+<!-- Download Cards Grid (Bento-style layout) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter w-full max-w-4xl">
+<!-- Android Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover-lift border border-surface-variant flex flex-col h-full relative overflow-hidden group">
+<div class="absolute top-0 right-0 -mr-8 -mt-8 w-32 h-32 bg-secondary-fixed/30 rounded-full blur-2xl opacity-50 group-hover:bg-secondary-fixed/50 transition-colors"></div>
+<div class="flex items-center gap-4 mb-6 z-10">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined" style="font-size: 28px;">android</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Android</h2>
+<span class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm rounded-full mt-1">APK Download</span>
+</div>
+</div>
+<div class="flex-grow z-10 mb-8">
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Works fully offline without data</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Perfectly optimized for tablets and phones</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Small file size for quick download</span>
+</li>
+</ul>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-lg font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-colors btn-scale z-10 flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined">download</span> Download for Android (APK)
+                </button>
+</div>
+<!-- Windows Card -->
+<div class="bg-surface-container-lowest rounded-xl p-8 shadow-sm hover-lift border border-surface-variant flex flex-col h-full relative overflow-hidden group">
+<div class="absolute top-0 right-0 -mr-8 -mt-8 w-32 h-32 bg-primary-fixed/30 rounded-full blur-2xl opacity-50 group-hover:bg-primary-fixed/50 transition-colors"></div>
+<div class="flex items-center gap-4 mb-6 z-10">
+<div class="w-12 h-12 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-size: 28px;">desktop_windows</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Windows</h2>
+<span class="inline-block px-3 py-1 bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm rounded-full mt-1">Desktop App</span>
+</div>
+</div>
+<div class="flex-grow z-10 mb-8">
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Full desktop experience and workspace</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Automatic sync when connected online</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span>Robust performance for large curriculum files</span>
+</li>
+</ul>
+</div>
+<button class="w-full bg-tertiary-container text-on-tertiary-container py-4 rounded-lg font-label-md text-label-md hover:bg-tertiary transition-colors btn-scale z-10 flex items-center justify-center gap-2 shadow-sm">
+<span class="material-symbols-outlined">download</span> Download for Windows
+                </button>
+</div>
+</div>
+<!-- System Requirements (Optional detail section typical of SaaS) -->
+<div class="mt-16 text-center">
+<a class="text-primary font-label-md text-label-md hover:underline flex items-center justify-center gap-1" href="#">
+                View detailed system requirements <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+</a>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="w-full border-t border-outline-variant bg-surface-container-lowest">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto gap-8 md:gap-0">
+<div class="flex items-center gap-4">
+<img alt="PrimeClass Logo" class="h-8 w-8 object-contain rounded-sm grayscale opacity-70" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZR_tfMrUPyfAltTDdHn8LsyKgo8CnqaNK_EFGkFj-QjwFrura77-Y6SEJP7Fn3T88yWSnrl6jaST5WnmvoZwPy1bBpcWcZz26Pz8x1Wap-wDORL7Qia3BI_OjXa89F5uOUvgVtYwsx0lk2qwbQ85bAQKyS0YasEVOVZC7XJAMTv5uqR9abz3ptKAh4kyvLsYcRimrprIMISQRfsz8gP1I87n6b1Ezo1F0j8Bfdw9j3GdI72vZvjxLDjMhIZGYlMgyWQ">
+<span class="font-headline-md text-headline-md text-on-surface">PrimeClass</span>
+</div>
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Cookie Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Contact Us</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Careers</a>
+</nav>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                © 2026 PrimeClass Technologies. All rights reserved.
+            </p>
+</div>
+</footer>
+</body></html>
